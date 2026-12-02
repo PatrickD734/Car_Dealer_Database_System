@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local database files / dumps you don't want shared
+*.sqlite
+*.db
+*.log
+
